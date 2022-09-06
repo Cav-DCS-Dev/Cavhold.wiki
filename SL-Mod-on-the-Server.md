@@ -1,0 +1,1 @@
+Short user guide for any new admins. What commands to use, how to register as admin etc. No sensitive information on here.
