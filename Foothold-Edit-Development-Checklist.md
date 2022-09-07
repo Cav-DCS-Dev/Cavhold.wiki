@@ -12,3 +12,6 @@ For options file:
 ["labels"] = 2 -> ABBREVIATED<br />
 ["labels"] = 3 -> SYMBOL ONLY<br />
 ["labels"] = 4 -> DOT NEUTRAL<br />
+
+Whenever you save the mission editor on your PC, the options.lua from your local machine copies over to the .miz internals.
+The server host's options.lua will override your .miz options.
