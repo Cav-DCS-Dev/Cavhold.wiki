@@ -4,3 +4,9 @@ Following actions should be done before pushing to Git.
 * Do restart file upload again in Mission editor for Foothold_X.X.X.miz
 * Delete required modules fields in "mission" file
 * Create a Git tag when tested for major releases
+
+For options file:
+
+["labels"] = 0 -> NO LABELS
+["labels"] = 0 -> NO LABELS
+["labels"] = 0 -> NO LABELS
