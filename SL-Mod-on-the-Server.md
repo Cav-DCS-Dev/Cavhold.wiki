@@ -30,7 +30,7 @@ Chat Command | Description
 -full stats id X |  See detailed stats of a connected player.
 -admin score | Displays the   current penalty status of all connected players.
 -admin score   statID X | Displays a   detailed breakdown of a specific players penalties. Uses the   "statId" associated with each player as found in the stats file.
--admin forgive <id> <type> <index> | Forgives a player   of a specific penalty.      id : statId     type : th, tk, ch, ck represent teamHit, teamKill, collisionHit, and   collisionKill.      index : The index of the penalty as described in score statId or the   penaltyStats.lua file.
+-admin forgive id type index | Forgives a player   of a specific penalty.      id : statId     type : th, tk, ch, ck represent teamHit, teamKill, collisionHit, and   collisionKill.      index : The index of the penalty as described in score statId or the   penaltyStats.lua file.
 -admin add   <player> | Add player as an   admin.
 
 
