@@ -21,17 +21,17 @@ xmlns="http://www.w3.org/TR/REC-html40">
 Chat Command | Description
 -- | --
 -admin id spec | List IDs of   players to kick to spectator
--admin   id spec X | Kick   player to spectator
--admin id   kick | List IDs of   players to kick
--admin   id kick X   -admin   kick <player> | Kick   player
+-admin   id spec _X_ | Kick   player to spectator
+-admin id kick | List IDs of   players to kick
+-admin id kick _X_ <br />-admin kick _player_ | Kick   player
 -admin id ban | List IDs of   players to ban
--admin   id ban X   -admin   ban <player> | Ban   player
+-admin   id ban _X_ <br />-admin   ban _player_ | Ban   player
 -stats show |  Show all connected player stats.
--full stats id X |  See detailed stats of a connected player.
+-full stats id _X_ |  See detailed stats of a connected player.
 -admin score | Displays the   current penalty status of all connected players.
--admin score   statID X | Displays a   detailed breakdown of a specific players penalties. Uses the   "statId" associated with each player as found in the stats file.
--admin forgive id type index | Forgives a player   of a specific penalty.      id : statId     type : th, tk, ch, ck represent teamHit, teamKill, collisionHit, and   collisionKill.      index : The index of the penalty as described in score statId or the   penaltyStats.lua file.
--admin add   <player> | Add player as an   admin.
+-admin score   statID _X_ | Displays a   detailed breakdown of a specific players penalties. Uses the   "statId" associated with each player as found in the stats file.
+-admin forgive _id type index_ | Forgives a player   of a specific penalty.      id : statId     type : th, tk, ch, ck represent teamHit, teamKill, collisionHit, and   collisionKill.      index : The index of the penalty as described in score statId or the   penaltyStats.lua file.
+-admin add   _player_ | Add player as an   admin.
 
 
 
