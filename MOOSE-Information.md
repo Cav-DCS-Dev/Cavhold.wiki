@@ -9,3 +9,6 @@ https://flightcontrol-master.github.io/MOOSE_DOCS/Interactive_Debug_Guide.html
 Documentation on MIST is located here
 https://github.com/mrSkortch/MissionScriptingTools
 https://wiki.hoggitworld.com/view/Mission_Scripting_Tools_Documentation
+
+MOOSE Sample Missions:
+https://github.com/FlightControl-Master/MOOSE_MISSIONS
