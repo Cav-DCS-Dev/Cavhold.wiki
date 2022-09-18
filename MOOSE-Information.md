@@ -12,3 +12,4 @@ https://wiki.hoggitworld.com/view/Mission_Scripting_Tools_Documentation
 
 MOOSE Sample Missions:
 https://github.com/FlightControl-Master/MOOSE_MISSIONS
+https://github.com/FlightControl-Master/MOOSE_MISSIONS_UNPACKED
